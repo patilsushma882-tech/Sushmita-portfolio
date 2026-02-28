@@ -10,6 +10,7 @@ function App() {
           <div className="nav-links">
             <a href="#">Home</a>
             <a href="#about">About</a>
+            <a href="#education">Education</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
@@ -43,6 +44,43 @@ function App() {
             hands-on experience in encryption algorithms, web security, and
             system architecture design.
           </p>
+
+          <p>
+            I am highly motivated to grow as a cybersecurity professional and
+            continuously refine my technical and analytical skills. I enjoy
+            understanding how systems work internally and identifying ways to
+            strengthen their security and efficiency. I believe consistency,
+            curiosity, and disciplined learning are key factors in becoming a
+            reliable and impactful engineer.
+          </p>  
+        </div>
+      </section>
+
+      {/* EDUCATION */}
+      <section id="education" className="education-section">
+        <h2>Education</h2>
+
+        <div className="education-container">
+
+          <div className="education-card">
+            <h3>Bachelor of Engineering – CSE (Cyber Security)</h3>
+            <p>ACS College of Engineering</p>
+            <p>2022 – 2026</p>
+            <p>CGPA: 8.12</p>
+          </div>
+
+          <div className="education-card">
+            <h3>PUC – 72%</h3>
+            <p>Sharanbasveshwar Residential PU College</p>
+            <p>Completed: 2022</p>
+          </div>
+
+          <div className="education-card">
+            <h3>SSLC – 83.68%</h3>
+            <p>Shree Basaveshwar Public School</p>
+            <p>Completed: 2020</p>
+          </div>
+
         </div>
       </section>
 

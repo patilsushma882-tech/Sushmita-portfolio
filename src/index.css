@@ -36,7 +36,6 @@ nav {
 section {
   padding: 160px 60px;
   text-align: center;
-  border-bottom: 1px solid #111;
 }
 
 h1 {
@@ -91,6 +90,47 @@ p {
   text-align: left;
 }
 
+/* EDUCATION */
+.education-section {
+  padding: 120px 60px;
+  text-align: center;
+}
+
+.education-section h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.education-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.education-card {
+  background: #111;
+  padding: 30px;
+  width: 300px;
+  border: 1px solid #222;
+  transition: 0.3s;
+  text-align: left;
+}
+
+.education-card:hover {
+  border: 1px solid white;
+  transform: translateY(-8px);
+}
+
+.education-card h3 {
+  margin-bottom: 15px;
+}
+
+.education-card p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
 /* SKILLS */
 .skills-section {
   padding: 120px 60px;
@@ -120,7 +160,6 @@ p {
 .skill-card:hover {
   border: 1px solid white;
   transform: translateY(-8px);
-  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
 }
 
 .skill-card h3 {
@@ -161,7 +200,6 @@ p {
 .project-card:hover {
   border: 1px solid white;
   transform: translateY(-8px);
-  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
 }
 
 .project-card h3 {
